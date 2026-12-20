@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demostración de un sitio para un perfil de abogacía.">
+  <meta name="theme-color" content="#13302c">
+  <title>Abogacía | Sitio de muestra</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="movimiento.js" defer></script>
+</head>
+<body id="inicio">
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
+      <span class="monograma" aria-hidden="true">AD</span>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+        Menú <span aria-hidden="true"></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#areas">Áreas</a>
+        <a href="#formacion">Formación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="nombre">
+      <div class="contenedor portada">
+        <div class="presentacion">
+          <p class="rotulo">Demostración de diseño</p>
+          <h1 id="nombre" tabindex="-1">Abogacía <span>Profesional</span></h1>
+          <p class="lema">Perfil profesional de muestra</p>
+          <a class="contacto" href="#contacto">Ir a contacto</a>
+        </div>
+        <div class="portada-sello" aria-hidden="true">
+          <span>AD</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="sobre-mi" aria-labelledby="titulo-sobre-mi" tabindex="-1">
+      <div class="contenedor sobre-mi" data-entrada>
+        <h2 id="titulo-sobre-mi">Sobre mí</h2>
+        <p>Este espacio presenta el perfil y las áreas de práctica de un profesional del derecho en un sitio de muestra.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion-areas" id="areas" aria-labelledby="practica" tabindex="-1">
+      <div class="contenedor" data-entrada>
+        <h2 id="practica">Áreas de práctica</h2>
+        <ul class="areas" role="list">
+          <li>
+            <h3>Derecho Penal</h3>
+            <p>Espacio para resumir el área penal.</p>
+          </li>
+          <li>
+            <h3>Derecho Civil</h3>
+            <p>Espacio para resumir el área civil.</p>
+          </li>
+          <li>
+            <h3>Derecho Laboral</h3>
+            <p>Espacio para resumir el área laboral.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-compromiso">
+      <div class="contenedor compromiso" data-entrada>
+        <div>
+          <h2 id="titulo-compromiso">Mi compromiso</h2>
+          <p>Un espacio para presentar el enfoque de atención y comunicación de una práctica jurídica.</p>
+        </div>
+        <figure>
+          <img src="libro-juridico.webp" alt="Manuscrito jurídico histórico abierto en una vitrina" width="960" height="618" loading="lazy" decoding="async">
+          <figcaption>
+            <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_in_Red_Book_of_Ossory.jpg">Magna Carta en el Red Book of Ossory</a> · A.-K. D. · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion seccion-formacion" id="formacion" aria-labelledby="titulo-formacion" tabindex="-1">
+      <div class="contenedor" data-entrada>
+        <h2 id="titulo-formacion">Formación</h2>
+        <ul class="formacion" role="list">
+          <li>Estudios universitarios</li>
+          <li>Formación complementaria</li>
+          <li>Actualización profesional</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion-contacto" id="contacto" aria-labelledby="titulo-contacto" tabindex="-1">
+      <div class="contenedor datos-contacto" data-entrada>
+        <div>
+          <h2 id="titulo-contacto">Contacto</h2>
+          <p>Canales deshabilitados en esta demo.</p>
+        </div>
+        <div class="acciones-contacto">
+          <button class="contacto contacto-secundario" type="button" disabled>Escribir por Gmail</button>
+          <button class="contacto contacto-secundario" type="button" disabled>WhatsApp · Por definir</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor pie">
+      <p>Abogacía Profesional <span aria-hidden="true">·</span> Demo de diseño</p>
+    </div>
+  </footer>
+</body>
+</html>
